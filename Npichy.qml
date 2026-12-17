@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "NPI.js" as NPI
 
@@ -35,10 +36,10 @@ Panel {
   // ceiling.
   readonly property int maxResultsHeight: Style.space(430)
   readonly property int resultsHeight: results.length > 0 ? Math.min(resultList.contentHeight, root.maxResultsHeight) : 0
-  readonly property color foreground: bar ? bar.foreground : Color.foreground
-  readonly property color accent: Color.accent
-  readonly property color selectedBackground: Color.menu.selectedBackground
-  readonly property color selectedText: Color.menu.selectedText
+  readonly property color foreground: bar ? bar.foreground : Commons.Color.foreground
+  readonly property color accent: Commons.Color.accent
+  readonly property color selectedBackground: Commons.Color.menu.selectedBackground
+  readonly property color selectedText: Commons.Color.menu.selectedText
   readonly property string fontFamily: bar ? bar.fontFamily : Style.font.family
 
   property string query: ""
